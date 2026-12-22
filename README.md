@@ -13,11 +13,11 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg"><img src="./profile/cards/stack-light.svg" width="100%" alt="Stack: Python, PyTorch, TensorFlow, OpenCV, scikit-learn, NVIDIA, React, Next.js, TypeScript, Tailwind CSS, FastAPI, PostgreSQL, Docker, AWS, Git, C++"></picture>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img src="./profile/cards/stats-light.svg" width="49%" alt="Stats: 320 commits*, 18 PRs, 7 issues, 12 stars, 20 repos"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><img src="./profile/cards/languages-light.svg" width="49%" alt="Languages: Python 52%, TypeScript 24%, JavaScript 14%, C++ 7%, CSS 3%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img src="./profile/cards/stats-light.svg" width="49%" alt="Stats: 307 commits*, 1 PRs, 0 issues, 1 stars, 15 repos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><img src="./profile/cards/languages-light.svg" width="49%" alt="Languages: TypeScript 51%, Python 32%, HTML 9%, JavaScript 4%, CSS 3%, Other 1%"></picture>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><img src="./profile/cards/streak-light.svg" width="100%" alt="872 contributions in the past year, current streak 0 days, longest 13 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><img src="./profile/cards/streak-light.svg" width="100%" alt="324 contributions in the past year, current streak 1 days, longest 3 days"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/projects-dark.svg"><img src="./profile/cards/projects-light.svg" width="100%" alt="Selected projects"></picture>
 
