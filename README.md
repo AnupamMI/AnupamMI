@@ -1,130 +1,52 @@
-<div align="center">
+### Hi, I'm Anupam 👋
 
-<img src="./banner.svg" width="100%" alt="Anupam Mishra — AI/ML Engineer · Computer Vision · Medical AI"/>
+```yaml
+name      : Anupam Mishra
+role      : AI/ML Engineer · Computer Vision · Medical AI
+education : B.Tech CSE (AI & ML), VIT-AP · 2023–2027 · CGPA 8.68
+location  : Delhi NCR, India · open to relocate
+research  : Deep RL (POMDPs) · Computational pathology · Edge AI
+awards    : IEEE Best Paper (ICICGR 2026) · 1st place APPTHETICS 3.0
+open_to   : AI/ML, computer vision and applied AI roles
+```
 
-<br/><br/>
+---
 
-**Lucknow, India** &nbsp;·&nbsp; **B.Tech CSE (AI & ML), VIT-AP '27** &nbsp;·&nbsp; **CGPA 8.7 / 10**
+**Focus**
 
-</div>
+- Building computer-vision systems for medical diagnostics that run on the edge (NVIDIA Jetson AGX Orin)
+- Research on belief-state learning in partially observable environments with deep recurrent RL
+- Shipping full-stack AI products that people can actually use
 
-<br/>
+---
 
-## I build computer-vision systems for medical diagnostics.
+**Selected work**
 
-> Right now I'm working on **AI-assisted cervical cytology screening** that runs on the edge, on **NVIDIA Jetson AGX Orin**.
->
-> On the research side, I work on **belief-state learning in POMDPs** with deep recurrent RL. That work received an **IEEE Best Paper Award**.
+| Project | What it is | Stack |
+|:--|:--|:--|
+| **Cervical cytology screening** · Ayukriyam × MiMD Lab, IIT Delhi | 4-class classification (NILM · LSIL · HSIL · SCC), best **91.94% test macro-F1**; detection benchmarks (RF-DETR, DETR, DINO); edge deployment on Jetson | PyTorch · OpenCV · Jetson |
+| [**Annotation ExE**](https://annotation-exe.onrender.com) | Annotation platform for whole-slide images: streams gigapixel slides as tiles, exports YOLO / COCO / CVAT | React · FastAPI · PostGIS · Docker |
+| [**Pravah Onboard**](https://pravah-onboard.vercel.app) | AI-native 90-day onboarding platform: agents suggest, people approve; live sync across joiner, manager and HR | Next.js · Supabase · Groq |
+| [**DRQN for POMDPs**](https://github.com/AnupamMI/DRQN_POMDP_Project) | Deep Recurrent Q-Network for belief-state estimation, ~23% higher reward than DQN across 16 seeds | PyTorch · LSTM |
+| [**J.A.R.V.I.S.**](https://github.com/AnupamMI/Jarvis) | Browser voice assistant with a reactive Three.js orb | React · Three.js · Groq |
+| [**CareLink**](https://github.com/AnupamMI/CareLink) | Health app for medication tracking and fitness monitoring | React Native · Expo |
 
-<br/><br/>
+---
 
-<img src="./h-now.svg" width="100%" alt="Now"/>
+**Publication**
 
-### AI/ML Intern &nbsp;·&nbsp; Ayukriyam Innovations × MiMD Lab, IIT Delhi
+**Belief-State Learning in Partially Observable Environments using DRQN** — IEEE ICICGR 2026 · 🏆 Best Paper Award · [code](https://github.com/AnupamMI/DRQN_POMDP_Project)
 
-*Cervical cytology classification · detection · dataset engineering*
+---
 
-**Focus** &nbsp;→&nbsp; `Computer Vision` &nbsp;`Deep RL` &nbsp;`Computational Pathology` &nbsp;`Edge AI`
+**Experience**
 
-<br/><br/>
+- **AI/ML Intern** · Ayukriyam Innovations × MiMD Lab, IIT Delhi · Jul – Dec 2026
+- **Digital Outreach Intern** · Australasian Centre for Human Rights and Health · Jun – Jul 2026
+- **Technical Team Lead** · Microsoft Student Chapter, VIT-AP · Oct 2024 – Apr 2026
 
-<img src="./h-highlights.svg" width="100%" alt="Highlights"/>
+---
 
-<img src="./highlights.svg" width="100%" alt="IEEE Best Paper Award 2026 · 91.94% macro-F1 on Jetson Orin · 1st place APPTHETICS 3.0 · Best Socially Relevant Project"/>
+**Stack** · Python · PyTorch · TensorFlow · OpenCV · NVIDIA Jetson · React · Next.js · TypeScript · FastAPI · PostgreSQL · Docker · AWS
 
-<br/><br/>
-
-<img src="./h-building.svg" width="100%" alt="Currently Building"/>
-
-### Cervical-Cell Cytology Screening Pipeline
-
-*Ayukriyam × MiMD Lab, IIT Delhi &nbsp;·&nbsp; Jul 2026 – Present*
-
-- **Classification** — 4-class pipeline (NILM · LSIL · HSIL · SCC). Best result: `EfficientNet-B0 V2` → **91.94% test macro-F1**
-- **Detection** — benchmarking **RF-DETR**, **DETR** and **DINO**
-- **Research** — **54-page** literature review across **20+ papers**
-
-<br/>
-
-### [Annotation ExE](https://annotation-exe.onrender.com) &nbsp;·&nbsp; [Live Demo →](https://annotation-exe.onrender.com/demo/)
-
-A **full-stack image annotation platform** for whole-slide images and general computer vision. It streams **gigapixel slides** as on-demand tiles and supports **YOLO / COCO / CVAT**.
-
-`React` `TypeScript` `FastAPI` `PostgreSQL + PostGIS` `Docker`
-
-<br/><br/>
-
-<img src="./h-publication.svg" width="100%" alt="Publication"/>
-
-### Belief-State Learning in Partially Observable Environments using DRQN
-
-**IEEE ICICGR 2026** &nbsp;·&nbsp; 🏆 **Best Paper Award**
-
-A Deep Recurrent Q-Network for belief-state estimation in POMDPs, with **~23% higher cumulative reward** than DQN across **16 independent seeds**.
-
-**→ [View Code](https://github.com/AnupamMI/DRQN_POMDP_Project)**
-
-<br/><br/>
-
-<img src="./h-projects.svg" width="100%" alt="Selected Projects"/>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/AnupamMI/CareLink">CareLink</a></h3>
-      AI health app for medication tracking, fitness monitoring and <b>CareScore</b>.<br/><br/>
-      <code>React Native</code> <code>Expo</code> <code>TypeScript</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/AnupamMI/Smart-Glove-Safety-Device">Sign Talk</a></h3>
-      Wearable multi-sensor system converting <b>ASL gestures</b> into real-time text.<br/><br/>
-      <code>C++</code> <code>Arduino</code> <code>IoT</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/AnupamMI/Jarvis">J.A.R.V.I.S.</a></h3>
-      Browser voice assistant with a reactive <b>Three.js orb</b> and Groq-powered commands.<br/><br/>
-      <code>React</code> <code>Three.js</code> <code>Groq</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/AnupamMI/DRQN_POMDP_Project">DRQN Research Platform</a></h3>
-      Configurable POMDP gridworld comparing <b>DQN vs DRQN</b> across 16 seeds.<br/><br/>
-      <code>Python</code> <code>PyTorch</code> <code>LSTM</code>
-    </td>
-  </tr>
-</table>
-
-<br/><br/>
-
-<img src="./h-experience.svg" width="100%" alt="Experience"/>
-
-| Period | Role |
-|:--|:--|
-| **Jul 2026 – Present** | **AI/ML Intern** · Ayukriyam × MiMD Lab, IIT Delhi |
-| **Jun – Jul 2026** | **Digital Outreach Intern** · Australasian Centre for Human Rights and Health |
-| **Oct 2024 – Apr 2026** | **Technical Team Lead** · Microsoft Student Chapter, VIT-AP |
-| **2023 – 2024** | **Core Member** · Machine Learning Club, VIT-AP |
-
-<br/><br/>
-
-<img src="./h-stack.svg" width="100%" alt="Tech Stack"/>
-
-| Domain | Tools |
-|:--|:--|
-| **AI / ML / CV** | Python · PyTorch · TensorFlow · OpenCV · Scikit-learn · NVIDIA Jetson |
-| **Web & Mobile** | React · Next.js · TypeScript · Tailwind |
-| **Backend & Tools** | FastAPI · PostgreSQL · Docker · AWS · Git |
-
-<br/>
-<img src="./divider.svg" width="100%"/>
-
-<div align="center">
-
-### Open to research collaborations, applied ML / CV roles, and interesting builds.
-
-<br/>
-
-<a href="https://www.linkedin.com/in/anupam-mishra-662b8721a/"><img src="./btn-linkedin.svg" height="62" alt="LinkedIn"/></a>&nbsp;<a href="mailto:anupsm.mishra123@gmail.com"><img src="./btn-email.svg" height="62" alt="Email"/></a>
-
-</div>
+**Contact** · [LinkedIn](https://www.linkedin.com/in/anupam-mishra-662b8721a/) · [Email](mailto:anupsm.mishra123@gmail.com) · [Portfolio](https://anupam-mishra.vercel.app)
