@@ -1,7 +1,5 @@
 ### Anupam Mishra
 
-AI/ML engineer building computer-vision systems for medical diagnostics that run on the edge, and full-stack AI products that people actually use.
-
 ```yaml
 role      : AI/ML Engineer · Computer Vision · Medical AI
 education : B.Tech CSE (AI & ML), VIT-AP · 2023–2027 · CGPA 8.7
