@@ -38,13 +38,14 @@ open_to   : AI/ML, computer vision and applied AI roles
 
 **Publication**
 
-**Belief-State Learning in Partially Observable Environments using DRQN** — IEEE ICICGR 2026, Best Paper Award · [code](https://github.com/AnupamMI/DRQN_POMDP_Project)
+**Belief-State Learning in Partially Observable Environments using DRQN** — IEEE ICICGR 2026, Best Paper Award
+[DOI: 10.1109/ICICGR68236.2026.11600149](https://doi.org/10.1109/ICICGR68236.2026.11600149) · [code](https://github.com/AnupamMI/DRQN_POMDP_Project)
 
 ---
 
 **Experience**
 
-| | |
+| Role | When |
 |:--|:--|
 | **AI/ML Intern** · Ayukriyam Innovations × MiMD Lab, IIT Delhi | Jul – Dec 2026 |
 | **Digital Outreach Intern** · Australasian Centre for Human Rights and Health | Jun – Jul 2026 |
@@ -54,12 +55,16 @@ open_to   : AI/ML, computer vision and applied AI roles
 
 **Stack**
 
-`Python` `PyTorch` `TensorFlow` `OpenCV` `NVIDIA Jetson` `React` `Next.js` `TypeScript` `FastAPI` `PostgreSQL` `Docker` `AWS`
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,react,nextjs,ts,tailwind,fastapi,postgres,docker,aws,git,linux&perline=14" alt="Python, PyTorch, TensorFlow, OpenCV, React, Next.js, TypeScript, Tailwind, FastAPI, PostgreSQL, Docker, AWS, Git, Linux"/>
+</p>
 
-**Activity**
-
-![contributions](./profile-3d-contrib/profile-green-animate.svg)
+Plus NVIDIA Jetson (edge deployment), Supabase, Three.js
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/anupam-mishra-662b8721a/) · [Email](mailto:anupsm.mishra123@gmail.com) · [Portfolio](https://anupam-mishra.vercel.app)
+<p align="left">
+  <a href="https://www.linkedin.com/in/anupam-mishra-662b8721a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:anupsm.mishra123@gmail.com"><img src="https://img.shields.io/badge/Email-1C1B19?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://anupam-mishra.vercel.app"><img src="https://img.shields.io/badge/Portfolio-1F5F5B?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+</p>
