@@ -5,7 +5,7 @@ AI/ML engineer building computer-vision systems for medical diagnostics that run
 ```yaml
 role      : AI/ML Engineer · Computer Vision · Medical AI
 education : B.Tech CSE (AI & ML), VIT-AP · 2023–2027 · CGPA 8.7
-location  : Delhi NCR, India · open to relocate
+location  : Delhi NCR, India · 
 research  : Deep RL (POMDPs) · Computational pathology · Edge AI
 awards    : IEEE Best Paper (ICICGR 2026) · 1st place APPTHETICS 3.0
 open_to   : AI/ML, computer vision and applied AI roles
