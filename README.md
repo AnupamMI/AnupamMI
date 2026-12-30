@@ -5,7 +5,7 @@ AI/ML engineer building computer-vision systems for medical diagnostics that run
 ```yaml
 role      : AI/ML Engineer · Computer Vision · Medical AI
 education : B.Tech CSE (AI & ML), VIT-AP · 2023–2027 · CGPA 8.7
-location  : Delhi NCR, India · 
+location  : Delhi NCR, India
 research  : Deep RL (POMDPs) · Computational pathology · Edge AI
 awards    : IEEE Best Paper (ICICGR 2026) · 1st place APPTHETICS 3.0
 open_to   : AI/ML, computer vision and applied AI roles
@@ -59,7 +59,12 @@ open_to   : AI/ML, computer vision and applied AI roles
   <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,react,nextjs,ts,tailwind,fastapi,postgres,docker,aws,git,linux&perline=14" alt="Python, PyTorch, TensorFlow, OpenCV, React, Next.js, TypeScript, Tailwind, FastAPI, PostgreSQL, Docker, AWS, Git, Linux"/>
 </p>
 
-Plus NVIDIA Jetson (edge deployment), Supabase, Three.js
+<p align="left">
+  <img src="https://img.shields.io/badge/NVIDIA_Jetson-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA Jetson"/>
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
+  <img src="https://img.shields.io/badge/Three.js-1C1B19?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js"/>
+  <img src="https://img.shields.io/badge/YOLO-1F5F5B?style=for-the-badge&logo=yolo&logoColor=white" alt="YOLO"/>
+</p>
 
 ---
 
